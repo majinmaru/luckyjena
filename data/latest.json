@@ -1,17 +1,17 @@
 {
-  "latestDrwNo": 1251,
-  "updatedAt": "2026-11-21T20:34:06.102Z",
+  "latestDrwNo": 1252,
+  "updatedAt": "2026-11-28T21:46:41.851Z",
   "latestDraw": {
-    "drwNo": 1251,
-    "drwNoDate": "2026-11-21",
+    "drwNo": 1252,
+    "drwNoDate": "2026-11-28",
     "nums": [
-      14,
-      18,
+      9,
       19,
-      29,
-      40,
-      45
+      23,
+      28,
+      33,
+      44
     ],
-    "bonusNo": 1
+    "bonusNo": 43
   }
 }
