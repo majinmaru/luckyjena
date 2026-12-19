@@ -1,7 +1,7 @@
 {
-  "latestDrwNo": 1254,
-  "totalDraws": 1254,
-  "updatedAt": "2026-12-13T05:38:19.710Z",
+  "latestDrwNo": 1255,
+  "totalDraws": 1255,
+  "updatedAt": "2026-12-19T18:32:26.286Z",
   "draws": [
     {
       "drwNo": 1,
@@ -16304,6 +16304,19 @@
         43
       ],
       "bonusNo": 23
+    },
+    {
+      "drwNo": 1255,
+      "drwNoDate": "2026-12-19",
+      "nums": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonusNo": 27
     }
   ]
 }
